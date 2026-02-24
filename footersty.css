@@ -1,0 +1,32 @@
+.container{
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #F5F7FA; 
+      
+}
+.sec2{
+    background-color: #263238;
+    
+  
+}
+
+.sec1{
+    display:flex;
+  background-color: #F5F7FA; 
+  font-size: 40px;
+    font-weight:550;
+         align-items: center;
+      justify-content: center;
+      
+
+}
+.but1{
+padding: 1px 10px 30px 10px;
+}
+button{
+    margin-left: 570px;
+      border-radius: 10px 10px;
+      border: none;
+      padding: 10px 15px 10px 15px; 
+      background-color:#4CAF4F;
+      
+}
